@@ -1,0 +1,30 @@
+# Obsidian internals
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Personal wiki content — not tracked in the template repo
+# Remove these lines if you want to version your own wiki content
+raw/papers/*
+raw/articles/*
+raw/assets/*
+wiki/concepts/*
+wiki/entities/*
+wiki/sources/*
+wiki/synthesis/*
+wiki/index.md
+wiki/log.md
+
+# Keep directory structure via .gitkeep
+!raw/papers/.gitkeep
+!raw/articles/.gitkeep
+!raw/assets/.gitkeep
+!wiki/concepts/.gitkeep
+!wiki/entities/.gitkeep
+!wiki/sources/.gitkeep
+!wiki/synthesis/.gitkeep
+
+# Claude Code local settings
+.claude/
+
+# OS files
+.DS_Store
