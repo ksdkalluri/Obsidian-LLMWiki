@@ -194,4 +194,4 @@ Personal content (`raw/*`, `wiki/*` pages) is gitignored by default. If you want
 
 ## Acknowledgments
 
-Pattern by [Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (April 2025). This repo is one instantiation — adapt freely.
+Pattern by [Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (April 2026). This repo is one instantiation — adapt freely.
